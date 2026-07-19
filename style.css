@@ -1,0 +1,78 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(180deg, #0f2a33 0%, #143d47 100%);
+  color: #eaf6f8;
+  font-family: "PingFang TC", "Microsoft JhengHei", "Noto Sans TC", system-ui, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  padding: 16px;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  max-width: 460px;
+  width: 100%;
+}
+
+h1 {
+  font-size: 1.5rem;
+  letter-spacing: 0.05em;
+}
+
+.subtitle {
+  font-size: 0.9rem;
+  color: #a8cdd6;
+  text-align: center;
+}
+
+canvas {
+  width: 100%;
+  max-width: 420px;
+  aspect-ratio: 420 / 640;
+  background: #10333d;
+  border-radius: 16px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
+  touch-action: manipulation;
+  cursor: pointer;
+}
+
+#dropBtn {
+  font-size: 1.3rem;
+  font-weight: bold;
+  padding: 12px 48px;
+  border: none;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #ffd85e, #f5a623);
+  color: #4a2f00;
+  cursor: pointer;
+  box-shadow: 0 4px 0 #b97a10;
+  transition: transform 0.05s, box-shadow 0.05s, opacity 0.2s;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+#dropBtn:active {
+  transform: translateY(3px);
+  box-shadow: 0 1px 0 #b97a10;
+}
+
+#dropBtn:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.hint {
+  font-size: 0.78rem;
+  color: #7fa8b1;
+  text-align: center;
+  max-width: 380px;
+}
