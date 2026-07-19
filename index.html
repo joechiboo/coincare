@@ -3,17 +3,25 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
-  <title>CoinCare 愛心投幣箱</title>
+  <title>CoinCare 愛心投幣箱 3D</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <main>
     <h1>🪙 CoinCare 愛心投幣箱</h1>
-    <p class="subtitle">抓準時機投幣，把錢投進護士的杯子裡，治癒病人！</p>
-    <canvas id="game" width="420" height="640"></canvas>
+    <p class="subtitle">抓準時機投幣，把錢投進旋轉護士的杯子裡，治癒病人！</p>
+    <div id="stage">
+      <canvas id="game"></canvas>
+      <div id="hud">治癒 0 位　｜　總捐款 $0　｜　連擊 0</div>
+      <div id="overlay">
+        <div class="big">🪙</div>
+        <div class="title">點擊投幣，瞄準護士的杯子！</div>
+        <div class="desc">接滿 5 枚，護士就會轉身餵病人喝下康復～<br>沒接到的錢會掉進愛心捐款箱，一樣是愛心 💗</div>
+      </div>
+    </div>
     <button id="dropBtn">🪙 投 幣</button>
-    <p class="hint">也可以點畫面或按空白鍵投幣。沒接到的錢會掉進愛心捐款箱，一樣是愛心 💗</p>
+    <p class="hint">也可以點畫面或按空白鍵投幣。</p>
   </main>
-  <script src="game.js"></script>
+  <script type="module" src="game.js"></script>
 </body>
 </html>
